@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Fast Charge</string>
+    <string name="widget_description">Tap to toggle Samsung fast charging. Status is read from the system setting.</string>
+</resources>
